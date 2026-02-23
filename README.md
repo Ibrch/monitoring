@@ -3,9 +3,9 @@
 You need to install Docker on your Mashine.
 
 Or just follow the Steps:
-    - wget -q https://github.com/ibrch/monitoring/  /to download the repository on your machine 
-    - chmod +x dependencies.sh / to give the script execution permession
-    - ./dependencies.sh / to run the script
+- wget -q https://github.com/ibrch/monitoring/  /to download the repository on your machine 
+- chmod +x dependencies.sh / to give the script execution permession
+- ./dependencies.sh / to run the script
 
 
 # Docker-Compose 
